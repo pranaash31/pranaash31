@@ -10,7 +10,6 @@ Sakthi Pranaash V works across applied AI, software engineering, and cloud techn
 - I share engineering insights, technical deep-dives, and hands-on explorations through [pranaashhnotes.ai](https://pranaashnotes.ai).
 
 
-
 ## Technical Achievements
 
 I was a finalist at Smart India Hackathon 2024 and achieved Top 5 at MEDHA National Hackathon 2026. I was also recognized as Techie of the Year at PSNACET in 2024.
