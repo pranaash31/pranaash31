@@ -9,8 +9,6 @@ Sakthi Pranaash V works across applied AI, software engineering, and cloud techn
 - ~~I thrive in *competitive innovation spaces*, taking part in *high-level hackathons, engineering challenges and technology competitions* with multiple recognitions and finalist achievements.~~
 - I share engineering insights, technical deep-dives, and hands-on explorations through [pranaashhnotes.ai](https://pranaashnotes.ai).
 
-## Artificial Intelligence & Machine Learning Engineer
-
 
 
 ## Technical Achievements
